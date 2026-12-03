@@ -8,7 +8,7 @@ window.SITE_CONFIG = {
   // Phone in international format, digits only for WhatsApp (no +, spaces or dashes)
   phoneDisplay: "+91 83683 49998",
   phoneTel: "+918368349998",
-  whatsappNumber: "919818813556",
+  whatsappNumber: "918368349998",
   whatsappDefaultMessage: "Hi! I'd like to enquire about a stay at The JARG Retreat.",
 
   email: "thejargretreat@gmail.com",
